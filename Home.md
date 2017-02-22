@@ -1,7 +1,7 @@
 # PowerShell_fmwrk wiki
 ## Getting Started
 Once all pre-requisite cmdlets have been installed, double-click the
-__StartFmwrk.bat__ file to launch the Menu.ps1 script in PowerShell ISE
+__StartFmwrk.bat__ file to launch the [Menu.ps1](https://github.com/Layer8Err/PowerShell_fmwrk/blob/master/Menu.ps1) script in PowerShell ISE
 
 ## Usage
 New scripts can be added to this framework, and will automatically be listed by the __menu__ function.
